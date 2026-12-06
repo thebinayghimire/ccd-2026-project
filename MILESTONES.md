@@ -10,16 +10,16 @@ Each milestone upgrades **SnapCloud** from a fragile single-VM prototype into a 
 
 ## Milestone Overview
 
-| Milestone | Target Week | Folder | Core Deliverable | AWS Services Used |
+| Milestone | Target Week | Folder & Guide | Core Deliverable | AWS Services Used |
 | :--- | :--- | :--- | :--- | :--- |
-| **M1: Single-VM IaaS Prototype** | Week 2 | `week2-ec2-local/` | FastAPI upload/gallery app running on EC2 with `/tmp/uploads` | EC2 (`t2.micro`), Security Group |
-| **M2: Durable Object Storage & VPC** | Week 3 | `week3-s3-vpc/` | Replace local disk with Amazon S3 + IAM Role + VPC networking | S3, IAM Instance Profile, VPC |
-| **M3: Managed PaaS & Relational DB** | Week 4 | `week4-eb-rds/` | Deploy via Elastic Beanstalk + store image metadata in PostgreSQL | Elastic Beanstalk, RDS PostgreSQL |
-| **M4: REST API & Presigned URLs** | Week 6 | `week6-rest-api/` | Secure download/share/delete endpoints using S3 presigned URLs | S3 Presigned URLs, FastAPI OpenAPI |
-| **M5: Event-Driven Processing** | Week 8 | `week8-lambda/` | Auto-generate thumbnails/metadata on S3 upload via Lambda | S3 Event Notifications, AWS Lambda, CloudWatch |
-| **M6: NoSQL & CDN Cost Optimisation** | Week 9 | `week9-dynamodb-cloudfront/` | Migrate metadata from RDS to DynamoDB + add CloudFront CDN | DynamoDB, CloudFront, Cost Explorer |
-| **M7: IaC & CI/CD Automation** | Week 10 | `week10-terraform-cicd/` | Provision full stack with Terraform + auto-deploy via GitHub Actions | Terraform, IAM, GitHub Actions |
-| **M8: Containers & Kubernetes** | Week 11 | `week11-kubernetes/` | Containerize app, push to ECR, deploy multi-replica on EKS | Docker, Amazon ECR, Amazon EKS |
+| **M1: Single-VM IaaS Prototype** | Week 2 | [`week2-ec2-local/`](week2-ec2-local/SNAPCLOUD_LAB_1_GUIDE.md) | FastAPI upload/gallery app running on EC2 with `/tmp/uploads` | EC2 (`t2.micro`), Security Group |
+| **M2: Durable Object Storage & VPC** | Week 3 | [`week3-s3-vpc/`](week3-s3-vpc/SNAPCLOUD_LAB_2_GUIDE.md) | Replace local disk with Amazon S3 + IAM Role + VPC networking | S3, IAM Instance Profile, VPC |
+| **M3: Managed PaaS & Relational DB** | Week 4 | [`week4-eb-rds/`](week4-eb-rds/SNAPCLOUD_LAB_3_GUIDE.md) | Deploy via Elastic Beanstalk + store image metadata in PostgreSQL | Elastic Beanstalk, RDS PostgreSQL |
+| **M4: REST API & Presigned URLs** | Week 6 | [`week6-rest-api/`](week6-rest-api/SNAPCLOUD_LAB_4_GUIDE.md) | Secure download/share/delete endpoints using S3 presigned URLs | S3 Presigned URLs, FastAPI OpenAPI |
+| **M5: Event-Driven Processing** | Week 8 | [`week8-lambda/`](week8-lambda/SNAPCLOUD_LAB_5_GUIDE.md) | Auto-tag & inspect uploaded images on S3 upload via Lambda | S3 Event Notifications, AWS Lambda, CloudWatch |
+| **M6: NoSQL & CDN Cost Optimisation** | Week 9 | [`week9-dynamodb-cloudfront/`](week9-dynamodb-cloudfront/SNAPCLOUD_LAB_6_GUIDE.md) | Migrate metadata from RDS to DynamoDB + add CloudFront CDN | DynamoDB, CloudFront, Cost Explorer |
+| **M7: IaC & CI/CD Automation** | Week 10 | [`week10-terraform-cicd/`](week10-terraform-cicd/SNAPCLOUD_LAB_7_GUIDE.md) | Provision full stack with Terraform + auto-validate via GitHub Actions | Terraform, IAM, GitHub Actions |
+| **M8: Containers & Kubernetes** | Week 11 | [`week11-kubernetes/`](week11-kubernetes/SNAPCLOUD_LAB_8_GUIDE.md) | Containerize app, push to registry, deploy multi-replica on K8s | Docker, Amazon ECR, Amazon EKS |
 
 ---
 

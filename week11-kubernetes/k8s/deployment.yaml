@@ -1,0 +1,42 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: snapcloud-deployment
+  labels:
+    app: snapcloud
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: snapcloud
+  template:
+    metadata:
+      labels:
+        app: snapcloud
+    spec:
+      containers:
+        - name: snapcloud
+          image: <YOUR_DOCKER_OR_ECR_IMAGE>:v1
+          ports:
+            - containerPort: 8000
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+            limits:
+              cpu: "250m"
+              memory: "256Mi"
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 3
+            periodSeconds: 5
+---
+# Note: Replace <YOUR_DOCKER_OR_ECR_IMAGE>:v1 with your pushed image URI before applying.
