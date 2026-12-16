@@ -30,6 +30,10 @@ Detailed per-milestone summaries sit in each lab folder
    home/docs). Optional extras: AWS Console shots (S3/DynamoDB/Lambda/Terraform), minikube pods.
 5. **Week 4 WCF lab: DONE** (local + live EB + cleaned up) —
    `../ccd-week4-lab/evidence/WEEK4_LAB_SUMMARY.md`.
-6. Commit/push of M1–M8 evidence: done 16 Dec (see git log) — GitHub Actions (M7) runs on push.
+6. Commit/push of M1–M8 evidence: done 16 Dec — org repo `ccd-2026-project` is
+   **read-only** for students (`push:false`, push returned 403), so work is pushed to the
+   personal fork **`github.com/thebinayghimire/ccd-2026-project`** (commit `e0b1182`).
+   GitHub Actions (M7) run on the fork: **validate job passed** (Python compileall +
+   `terraform fmt -check`/`validate`, 16s). Local `main` tracks fork; org remote kept as `origin`.
 7. Cleanup when no longer needed: EC2 #3 (`i-024233c392fc812e5`, still serving M2),
    `minikube stop`, EB `snapcloud-env` (Dec 6, still Ready), optional `terraform destroy`.
