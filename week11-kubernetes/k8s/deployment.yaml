@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: snapcloud
-          image: <YOUR_DOCKER_OR_ECR_IMAGE>:v1
+          image: snapcloud:v1 # local image; replace with <user>/snapcloud:v1 after `docker push`, or ECR URI for EKS
           ports:
             - containerPort: 8000
           resources:

@@ -1,7 +1,7 @@
 variable "aws_region" {
   description = "AWS region for SnapCloud resources"
   type        = string
-  default     = "us-east-1"
+  default     = "ap-southeast-2"
 }
 
 variable "bucket_name" {

@@ -17,9 +17,14 @@ uploads/
 .env
 .aws/
 terraform.tfstate*
+terraform.tfvars
+*.tfplan
 .terraform/
 
 # OS / Editor
 .DS_Store
 .vscode/
 .idea/
+
+# Terraform generated
+week10-terraform-cicd/terraform/lambda_function.zip
